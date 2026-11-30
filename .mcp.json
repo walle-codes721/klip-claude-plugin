@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "klip": {
+      "type": "http",
+      "url": "https://qebngjchdlgihsplwzbf.supabase.co/functions/v1/klip-api/mcp",
+      "headers": {
+        "Authorization": "Bearer ${KLIP_TOKEN}"
+      }
+    }
+  }
+}

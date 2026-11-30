@@ -1,0 +1,13 @@
+{
+  "name": "klip",
+  "owner": { "name": "Lino Labs", "url": "https://klip.social" },
+  "metadata": { "description": "Klip: your saved links, available to Claude Code." },
+  "plugins": [
+    {
+      "name": "klip",
+      "source": "./",
+      "description": "Recall and fetch the links you saved in Klip.",
+      "version": "0.1.0"
+    }
+  ]
+}
