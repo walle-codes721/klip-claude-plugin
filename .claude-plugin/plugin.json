@@ -1,6 +1,6 @@
 {
   "name": "klip",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Recall and fetch the links you saved in Klip. Open klip.social links, search your library, save URLs.",
   "author": { "name": "Lino Labs", "url": "https://klip.social" },
   "homepage": "https://klip.social",

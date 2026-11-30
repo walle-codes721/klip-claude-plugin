@@ -7,7 +7,7 @@
       "name": "klip",
       "source": "./",
       "description": "Recall and fetch the links you saved in Klip.",
-      "version": "0.1.1"
+      "version": "0.1.2"
     }
   ]
 }
